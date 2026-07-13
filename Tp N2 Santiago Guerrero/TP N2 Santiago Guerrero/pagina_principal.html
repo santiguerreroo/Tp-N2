@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Gallery | Inicio</title>
+    <link rel="icon" type="image/png" href="assets/imgs/Favicon.png">
+    <link rel="stylesheet" href="assets/src/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="pagina_principal.html">AUTO GALLERY</a>
+            </div>
+            
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+            
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="menu">
+                <li><a href="pagina_principal.html" class="active">Inicio</a></li>
+                <li><a href="deportivos.html">Deportivos</a></li>
+                <li><a href="sedan.html">Sedán</a></li>
+                <li><a href="coupe.html">Coupé</a></li>
+                <li><a href="consultas.html">Consultas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-video">
+            <video autoplay loop muted playsinline class="video-loop">
+                <source src="assets/video/videoplayback.mp4" type="video/mp4">
+                Tu navegador no soporta videos integrados.
+            </video>
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h1>Auto Gallery</h1>
+                    <p class="hero-text">Descubrí algunos de los autos más impresionantes del mundo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="categorias-seccion">
+            <h2>Categorías</h2>
+            <div class="grid-categorias">
+                <a href="deportivos.html" class="categoria-card card-dep">
+                    <div class="categoria-info">
+                        <h3>Deportivos</h3>
+                    </div>
+                </a>
+                <a href="sedan.html" class="categoria-card card-sed">
+                    <div class="categoria-info">
+                        <h3>Sedán</h3>
+                    </div>
+                </a>
+                <a href="coupe.html" class="categoria-card card-cou">
+                    <div class="categoria-info">
+                        <h3>Coupé</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="lanzamientos-seccion">
+            <h2>Lanzamientos Recientes</h2>
+            <div class="lista-lanzamientos">
+                <div class="lanzamiento-item">
+                    <img src="assets/imgs/ferrari-daytona-sp3.jpg" alt="Ferrari Daytona SP3">
+                    <div class="lanzamiento-detalle">
+                        <h3>Ferrari Daytona SP3</h3>
+                        <p>Edición limitada que homenajea a los prototipos deportivos de los años 60.</p>
+                    </div>
+                </div>
+                <div class="lanzamiento-item">
+                    <img src="assets/imgs/porsche-mission-x.jpg" alt="Porsche Mission X">
+                    <div class="lanzamiento-detalle">
+                        <h3>Porsche Mission X</h3>
+                        <p>Hiperdeportivo eléctrico conceptual con puertas Le Mans y rendimiento extremo.</p>
+                    </div>
+                </div>
+                <div class="lanzamiento-item">
+                    <img src="assets/imgs/aston-martin-valour.jpg" alt="Aston Martin Valour">
+                    <div class="lanzamiento-detalle">
+                        <h3>Aston Martin Valour</h3>
+                        <p>Conducción clásica pura, con motor V12 Twin-Turbo y caja manual.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Auto Gallery - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
